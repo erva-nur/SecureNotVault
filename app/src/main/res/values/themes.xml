@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SecureNotVault" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:textColorPrimary">#1E232C</item>
+        <!-- İkonlar için merkezi bir renk tanımlıyoruz -->
+        <item name="colorOnSurface">#000000</item>
+    </style>
+
+    <style name="Theme.SecureNotVault" parent="Base.Theme.SecureNotVault" />
+
+    <style name="PinButtonStyle" parent="Widget.Material3.Button.TextButton">
+        <item name="android:layout_width">65dp</item>
+        <item name="android:layout_height">65dp</item>
+        <item name="android:layout_margin">12dp</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textColor">#222222</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">#E9ECEF</item>
+    </style>
+</resources>

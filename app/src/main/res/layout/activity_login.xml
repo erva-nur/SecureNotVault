@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:id="@+id/main"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    android:background="#FFFFFF"
+
+    tools:context=".Login">
+
+
+    <TextView
+
+        android:id="@+id/txt_pin_title"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="80dp"
+
+        android:text="Unlock Your Vault"
+
+        android:textColor="#1E232C"
+
+        android:textSize="24sp"
+
+        android:textStyle="bold"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+    <TextView
+
+        android:id="@+id/txt_pin_indicator"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="30dp"
+
+        android:text="_ _ _ _"
+
+        android:textColor="#1E232C"
+
+        android:textSize="32sp"
+
+        android:textStyle="bold"
+
+        android:letterSpacing="0.3"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@id/txt_pin_title" />
+
+
+
+    <GridLayout
+
+        android:id="@+id/pin_grid"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginBottom="96dp"
+
+        android:columnCount="3"
+
+        android:rowCount="4"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent">
+
+
+        <Button
+
+            android:id="@+id/btn1"
+
+            style="@style/PinButtonStyle"
+
+            android:text="1" />
+
+
+        <Button
+
+            android:id="@+id/btn2"
+
+            style="@style/PinButtonStyle"
+
+            android:text="2" />
+
+
+        <Button
+
+            android:id="@+id/btn3"
+
+            style="@style/PinButtonStyle"
+
+            android:text="3" />
+
+
+
+        <Button
+
+            android:id="@+id/btn4"
+
+            style="@style/PinButtonStyle"
+
+            android:text="4" />
+
+
+
+        <Button
+
+            android:id="@+id/btn5"
+
+            style="@style/PinButtonStyle"
+
+            android:text="5" />
+
+
+
+        <Button
+
+            android:id="@+id/btn6"
+
+            style="@style/PinButtonStyle"
+
+            android:text="6" />
+
+
+
+        <Button
+
+            android:id="@+id/btn7"
+
+            style="@style/PinButtonStyle"
+
+            android:text="7" />
+
+
+
+        <Button
+
+            android:id="@+id/btn8"
+
+            style="@style/PinButtonStyle"
+
+            android:text="8" />
+
+
+
+        <Button
+
+            android:id="@+id/btn9"
+
+            style="@style/PinButtonStyle"
+
+            android:text="9" />
+
+
+
+        <Space
+
+            android:layout_width="80dp"
+
+            android:layout_height="80dp" />
+
+
+
+        <Button
+
+            android:id="@+id/btn0"
+
+            style="@style/PinButtonStyle"
+
+            android:text="0" />
+
+
+
+        <Button
+
+            android:id="@+id/btn_delete"
+
+            style="@style/PinButtonStyle"
+
+            android:text="⌫"
+
+            android:textColor="#000000" />
+
+
+    </GridLayout>
+
+
+
+    <ImageView
+
+        android:id="@+id/forgot_password"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginBottom="40dp"
+
+        android:onClick="forgotPassword"
+
+        app:layout_constraintBottom_toTopOf="@id/pin_grid"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:srcCompat="@drawable/forgot_password" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

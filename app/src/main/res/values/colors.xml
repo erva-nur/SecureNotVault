@@ -1,0 +1,6 @@
+<resources>
+    <color name="bg_light">#FFFFFF</color>
+    <color name="bg_dark">#121212</color>
+    <color name="text_light">#1E232C</color>
+    <color name="text_dark">#FFFFFF</color>
+</resources>

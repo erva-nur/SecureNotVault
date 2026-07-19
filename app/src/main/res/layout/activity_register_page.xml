@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    android:background="#FFFFFF"
+
+    tools:context=".RegisterPage">
+
+
+    <TextView
+
+        android:id="@+id/txt_register_title"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="80dp"
+
+        android:text="Set New PIN"
+
+        android:textColor="#1E232C"
+
+        android:textSize="24sp"
+
+        android:textStyle="bold"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+
+        android:id="@+id/txt_reg_pin_indicator"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="28dp"
+
+        android:letterSpacing="0.3"
+
+        android:text="_ _ _ _"
+
+        android:textColor="#1E232C"
+
+        android:textSize="32sp"
+
+        android:textStyle="bold"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@id/txt_register_title" />
+
+
+    <GridLayout
+
+        android:id="@+id/register_pin_grid"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginBottom="52dp"
+
+        android:columnCount="3"
+
+        android:rowCount="4"
+
+        app:layout_constraintBottom_toTopOf="@id/btn_agree_register"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent">
+
+
+        <Button android:id="@+id/reg_btn1" style="@style/PinButtonStyle" android:text="1" />
+
+        <Button android:id="@+id/reg_btn2" style="@style/PinButtonStyle" android:text="2" />
+
+        <Button android:id="@+id/reg_btn3" style="@style/PinButtonStyle" android:text="3" />
+
+        <Button android:id="@+id/reg_btn4" style="@style/PinButtonStyle" android:text="4" />
+
+        <Button android:id="@+id/reg_btn5" style="@style/PinButtonStyle" android:text="5" />
+
+        <Button android:id="@+id/reg_btn6" style="@style/PinButtonStyle" android:text="6" />
+
+        <Button android:id="@+id/reg_btn7" style="@style/PinButtonStyle" android:text="7" />
+
+        <Button android:id="@+id/reg_btn8" style="@style/PinButtonStyle" android:text="8" />
+
+        <Button android:id="@+id/reg_btn9" style="@style/PinButtonStyle" android:text="9" />
+
+        <Space android:layout_width="80dp" android:layout_height="80dp" />
+
+        <Button android:id="@+id/reg_btn0" style="@style/PinButtonStyle" android:text="0" />
+
+        <Button
+            android:id="@+id/reg_btn_delete"
+            style="@style/PinButtonStyle"
+            android:text="⌫"
+            android:textColor="#000000" />
+
+    </GridLayout>
+
+
+    <Button
+
+        android:id="@+id/btn_agree_register"
+
+        android:layout_width="320dp"
+
+        android:layout_height="55dp"
+
+        android:layout_marginBottom="60dp"
+
+        android:backgroundTint="#1E232C"
+
+        android:text="Agree and Register"
+
+        android:textColor="#FFFFFF"
+
+        android:textSize="16sp"
+
+        android:textStyle="bold"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
